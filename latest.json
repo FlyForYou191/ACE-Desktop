@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T15:36:03+08:00",
+  "generated_at": "2026-12-20T17:05:18+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-release/main/",
   "channels": {
     "stable": {
@@ -12,8 +12,8 @@
         "file": "ACE-4.0.3.apk",
         "size": 1216035,
         "sha256": "a372435b74f202cae2a071d7ee4de08ac3bbf9d54885c21441aa3e545a61b056",
-        "notes": "切换为 GitHub 更新源，修复自动更新检查",
-        "published_at": "2026-12-20T15:36:03+08:00",
+        "notes": "自动发布：ACE 手机端新构建，覆盖安装并保留数据",
+        "published_at": "2026-12-20T17:05:18+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0"
       },
       "desktop": {
