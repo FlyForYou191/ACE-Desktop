@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T17:10:40+08:00",
+  "generated_at": "2026-12-20T17:11:36+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-release/main/",
   "channels": {
     "stable": {
@@ -13,7 +13,7 @@
         "size": 1216035,
         "sha256": "a372435b74f202cae2a071d7ee4de08ac3bbf9d54885c21441aa3e545a61b056",
         "notes": "自动发布：ACE 手机端新构建，覆盖安装并保留数据",
-        "published_at": "2026-12-20T17:10:40+08:00",
+        "published_at": "2026-12-20T17:11:36+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0"
       },
       "desktop": {
