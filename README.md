@@ -9,7 +9,7 @@ ACE 是一个跑在 Windows 上的桌面增强小工具，移动端配合桌面�
 - 桌面端与移动端互联：投屏、远程操作（同一局域网内直连）
 - 屏幕待机与唤醒管理
 
-> **移动端安装包已迁到独立仓库：[ACE-mobile-release](https://github.com/FlyForYou191/ACE-mobile-release)**。
+> **移动端安装包已迁到独立仓库：[ACE-Android](https://github.com/FlyForYou191/ACE-Android)**。
 > 本仓库根目录仍留着一份 `ACE-4.1.0.apk`，只给旧版本客户端兼容用，新用户请去移动端仓库下载。
 
 ## 下载
@@ -17,7 +17,7 @@ ACE 是一个跑在 Windows 上的桌面增强小工具，移动端配合桌面�
 | 端 | 版本 | 在哪下 |
 |---|---|---|
 | 桌面端（Windows 10/11 64 位） | 1.7.12 | 右侧 **Releases** → `桌面端 1.7.12` → `ACE-1.7.12-Setup.exe` |
-| 移动端（Android 8.0 及以上） | 4.1.0 | **[ACE-mobile-release](https://github.com/FlyForYou191/ACE-mobile-release)** |
+| 移动端（Android 8.0 及以上） | 4.1.0 | **[ACE-Android](https://github.com/FlyForYou191/ACE-Android)** |
 
 ## 安装
 
