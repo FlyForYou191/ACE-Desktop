@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T17:10:25+08:00",
+  "generated_at": "2026-12-23T17:24:06+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-release/main/",
   "channels": {
     "stable": {
@@ -12,9 +12,11 @@
         "file": "ACE-4.1.0.apk",
         "size": 1220135,
         "sha256": "3aa4f85cc51edcf419af0f41843a7d1edec147a9108afc1fb0d70f1e2ec188c9",
-        "notes": "ACE 手机端 4.1.0：Rust 重写阶段 2 收尾，悬浮窗高度双向缩放 + 真实 FPS/1%Low、调控页进程冻结、开机按名单重挂；覆盖安装保留数据。",
-        "published_at": "2026-12-23T16:18:55+08:00",
-        "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0"
+        "notes": "ACE 移动端 4.1.0：更新包改为 Release 附件托管（android-v4.1.0），后续版本各自留档，可回退旧版；main 根目录仍保留当前版一份，兼容只按 base_url+file 拼地址的旧客户端。",
+        "published_at": "2026-12-23T17:24:06+08:00",
+        "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
+        "url": "https://github.com/FlyForYou191/ACE-release/releases/download/android-v4.1.0/ACE-4.1.0.apk",
+        "release_tag": "android-v4.1.0"
       },
       "desktop": {
         "version": "1.7.12",
