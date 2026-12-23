@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T16:19:16+08:00",
+  "generated_at": "2026-12-23T17:10:25+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-release/main/",
   "channels": {
     "stable": {
@@ -17,14 +17,14 @@
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0"
       },
       "desktop": {
-        "version": "1.7.11",
+        "version": "1.7.12",
         "min_version": "1.0.0",
-        "file": "releases/ACE-1.7.11-Setup.exe",
-        "url": "https://github.com/FlyForYou191/ACE-release/releases/download/desktop-v1.7.11/ACE-1.7.11-Setup.exe",
-        "size": 64897891,
-        "sha256": "1aa88d38bacb1a6b2e043c0fb1699f6202e32169b318ec5b218560517c5f6f23",
-        "notes": "ACE 桌面端 1.7.11：退出期 0xc0000005 彻底修掉（跳过解释器 teardown）；代码保护第一步——后端 37 模块编译为原生扩展、前端 JS 混淆；熄屏最深睡、灯效静态待机、唤醒点屏均保持。",
-        "published_at": "2026-12-23T16:19:16+08:00",
+        "file": "releases/ACE-1.7.12-Setup.exe",
+        "url": "https://github.com/FlyForYou191/ACE-release/releases/download/desktop-v1.7.12/ACE-1.7.12-Setup.exe",
+        "size": 64908770,
+        "sha256": "e979cfff8265d337ad2b70b3767ebdff13790351f99fc3a0035bfe5111b91dc5",
+        "notes": "ACE 桌面端 1.7.12：修「检查更新报 更新源不可用 OS Error 12002」。根因是更新抓取写死 WinHTTP 直连（NO_PROXY），本机访问 GitHub 必须经系统代理；现在抓取与下载都按「系统代理 → 直连 → WinHTTP 兜底」三档出口，实测清单 645ms、安装包下载带 sha256 与进度。代理请保持开启。",
+        "published_at": "2026-12-23T17:10:25+08:00",
         "signer_sha256": null,
         "signature_status": "NotSigned"
       }
