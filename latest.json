@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T17:58:29+08:00",
+  "generated_at": "2026-12-23T18:14:49+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Desktop/main/",
   "channels": {
     "stable": {
@@ -19,14 +19,14 @@
         "release_tag": "android-v4.1.0"
       },
       "desktop": {
-        "version": "1.7.12",
+        "version": "1.7.13",
         "min_version": "1.0.0",
-        "file": "releases/ACE-1.7.12-Setup.exe",
-        "url": "https://github.com/FlyForYou191/ACE-Desktop/releases/download/desktop-v1.7.12/ACE-1.7.12-Setup.exe",
-        "size": 64908770,
-        "sha256": "e979cfff8265d337ad2b70b3767ebdff13790351f99fc3a0035bfe5111b91dc5",
-        "notes": "桌面端 1.7.12：修复部分网络环境下「检查更新」失败的问题；更新流程更稳，下载失败会自动换线路重试。",
-        "published_at": "2026-12-23T17:58:17+08:00",
+        "file": "releases/ACE-1.7.13-Setup.exe",
+        "url": "https://github.com/FlyForYou191/ACE-Desktop/releases/download/desktop-v1.7.13/ACE-1.7.13-Setup.exe",
+        "size": 64914391,
+        "sha256": "321dddd437809934ea95e352d1c5c8ea2ab56814dca5324564e1b061234c75da",
+        "notes": "更新检查更稳：优先读单文件签名清单，验签失败会自动退避重试；默认更新源切到新仓库地址。",
+        "published_at": "2026-12-23T18:14:49+08:00",
         "signer_sha256": null,
         "signature_status": "NotSigned"
       }
