@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T17:54:26+08:00",
-  "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-release/main/",
+  "generated_at": "2026-12-23T17:58:17+08:00",
+  "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Desktop/main/",
   "channels": {
     "stable": {
       "android": {
@@ -22,11 +22,11 @@
         "version": "1.7.12",
         "min_version": "1.0.0",
         "file": "releases/ACE-1.7.12-Setup.exe",
-        "url": "https://github.com/FlyForYou191/ACE-release/releases/download/desktop-v1.7.12/ACE-1.7.12-Setup.exe",
+        "url": "https://github.com/FlyForYou191/ACE-Desktop/releases/download/desktop-v1.7.12/ACE-1.7.12-Setup.exe",
         "size": 64908770,
         "sha256": "e979cfff8265d337ad2b70b3767ebdff13790351f99fc3a0035bfe5111b91dc5",
-        "notes": "ACE 桌面端 1.7.12：修「检查更新报 更新源不可用 OS Error 12002」。根因是更新抓取写死 WinHTTP 直连（NO_PROXY），本机访问 GitHub 必须经系统代理；现在抓取与下载都按「系统代理 → 直连 → WinHTTP 兜底」三档出口，实测清单 645ms、安装包下载带 sha256 与进度。代理请保持开启。",
-        "published_at": "2026-12-23T17:10:25+08:00",
+        "notes": "桌面端 1.7.12：修复部分网络环境下「检查更新」失败的问题；更新流程更稳，下载失败会自动换线路重试。",
+        "published_at": "2026-12-23T17:58:17+08:00",
         "signer_sha256": null,
         "signature_status": "NotSigned"
       }
