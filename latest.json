@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T17:58:17+08:00",
+  "generated_at": "2026-12-23T17:58:29+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Desktop/main/",
   "channels": {
     "stable": {
@@ -12,10 +12,10 @@
         "file": "ACE-4.1.0.apk",
         "size": 1220135,
         "sha256": "3aa4f85cc51edcf419af0f41843a7d1edec147a9108afc1fb0d70f1e2ec188c9",
-        "notes": "移动端 4.1.0：与桌面端 1.7.x 配套，优化连接稳定性，修复投屏与操作延迟问题。（正式下载见 ACE-mobile-release 仓库）",
-        "published_at": "2026-12-23T17:54:26+08:00",
+        "notes": "移动端 4.1.0：与桌面端 1.7.x 配套，优化连接稳定性，修复投屏与操作延迟问题。 （正式下载见 ACE-Android 仓库）",
+        "published_at": "2026-12-23T17:58:29+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-release/releases/download/android-v4.1.0/ACE-4.1.0.apk",
+        "url": "https://github.com/FlyForYou191/ACE-Desktop/releases/download/android-v4.1.0/ACE-4.1.0.apk",
         "release_tag": "android-v4.1.0"
       },
       "desktop": {
