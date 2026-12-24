@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T18:58:40+08:00",
+  "generated_at": "2026-12-24T18:58:55+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Desktop/main/",
   "channels": {
     "stable": {
       "desktop": {
-        "version": "1.7.13",
+        "version": "1.14.3",
         "min_version": "1.0.0",
-        "file": "releases/ACE-1.7.13-Setup.exe",
-        "url": "https://github.com/FlyForYou191/ACE-Desktop/releases/download/desktop-v1.7.13/ACE-1.7.13-Setup.exe",
-        "size": 64914391,
-        "sha256": "321dddd437809934ea95e352d1c5c8ea2ab56814dca5324564e1b061234c75da",
-        "notes": "更新检查更稳：优先读单文件签名清单，验签失败会自动退避重试；默认更新源切到新仓库地址。",
-        "published_at": "2026-12-23T18:14:49+08:00",
+        "file": "releases/ACE-1.14.3-Setup.exe",
+        "url": "https://github.com/FlyForYou191/ACE-Desktop/releases/download/desktop-v1.14.3/ACE-1.14.3-Setup.exe",
+        "size": 65069563,
+        "sha256": "d7189c743ed6a28fa2c262592eded01b6bf572fe2dc1d5a910068a7780643cfb",
+        "notes": "桌面端 1.14.3：HUD 显示项新增风扇/功耗/帧时间/GPU热点；修复切屏后 FPS 停采；HUD 背景板宽度失真与分隔线按类分组；组内去掉重复文字标签",
+        "published_at": "2026-12-24T18:58:55+08:00",
         "signer_sha256": null,
         "signature_status": "NotSigned"
       }
